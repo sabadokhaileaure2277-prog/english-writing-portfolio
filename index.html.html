@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My English Writing Portfolio</title>
+<style>
+:root{--ink:#202638;--muted:#687086;--paper:#fff;--bg:#f3f5f9;--accent:#5b63c7;--line:#e4e7ef;--soft:#eef0ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Arial,Helvetica,sans-serif}
+header{background:linear-gradient(135deg,#252d50,#515db5);color:white;padding:54px 22px 48px}
+.wrap{max-width:980px;margin:auto}
+.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:.76rem;font-weight:700;opacity:.8}
+h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;margin:12px 0}
+header p{max-width:620px;color:#e7e9ff;margin:12px 0 0}
+main{padding:32px 18px 64px}
+.intro,.work-card,.growth{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:20px;box-shadow:0 5px 20px #20263808}
+h2{margin:0 0 8px;font-size:1.35rem}
+h3{margin:0 0 14px;font-size:1.12rem}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:block;font-weight:700;font-size:.9rem;margin:0 0 6px}
+input,textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:1px solid #d9deea;border-radius:9px;padding:11px 12px}
+input:focus,textarea:focus{outline:3px solid #5b63c72b;border-color:var(--accent)}
+textarea{min-height:180px;resize:vertical}
+.field{margin:0 0 15px}
+.smallarea{min-height:90px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+button,.link-button{border:0;border-radius:9px;padding:10px 15px;font:700 .92rem Arial;cursor:pointer;text-decoration:none;display:inline-block}
+body.edit-mode [data-text-editable]{outline:1px dashed #7a80d5;outline-offset:4px;border-radius:3px;cursor:text}
+body.edit-mode [data-text-editable]:focus{outline:2px solid var(--accent);background:#f8f8ff}
+.primary{background:var(--accent);color:white}
+.secondary{background:var(--soft);color:#343c8a}
+.danger{background:#fff0f0;color:#a33b3b}
+.status{font-size:.85rem;color:var(--muted);margin-top:12px}
+.work-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:18px}
+.pill{background:var(--soft);color:#454da0;border-radius:99px;padding:5px 10px;font-size:.78rem;font-weight:700}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:10px 20px 35px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.intro,.work-card,.growth{padding:18px}.work-head{align-items:flex-start;flex-direction:column}}
+@media print{body{background:white}.actions,button,.status{display:none!important}.intro,.work-card,.growth{box-shadow:none;break-inside:avoid}textarea,input{border:0;padding:0;overflow:visible}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="eyebrow">Student portfolio · English class</div>
+  <h1>My Writing Portfolio</h1>
+  <p>A collection of three writing pieces from this semester, with a little context about what I worked on and how my writing has grown.</p>
+ </div>
+</header>
+<main class="wrap">
+ <section class="intro">
+  <h2>Welcome</h2>
+  <p class="muted">Use this space to introduce yourself and explain how you chose the three pieces below. Replace this starter text with your own words.</p>
+  <div class="field">
+   <label for="student">Your name</label>
+   <input id="student" data-save placeholder="Enter your name">
+  </div>
+  <div class="field">
+   <label for="about">About this portfolio</label>
+   <textarea id="about" class="smallarea" data-save placeholder="Example: I chose these three pieces because they show different skills I practiced in English class..."></textarea>
+  </div>
+ </section>
+
+ <div class="work-head">
+  <div><h2>My three writing pieces</h2><div class="muted">Add a title, paste your writing, and include a link if your work is in Google Docs.</div></div>
+  <span class="pill">3 portfolio entries</span>
+ </div>
+ <section id="works">
+  <article class="work-card">
+   <h3>Writing piece 1</h3>
+   <div class="grid">
+    <div class="field"><label for="title1">Title / assignment name</label><input id="title1" data-save placeholder="Name of your first assignment"></div>
+    <div class="field"><label for="type1">Type of writing</label><input id="type1" data-save placeholder="Essay, reflection, research, etc."></div>
+   </div>
+   <div class="field"><label for="desc1">What was this assignment about?</label><textarea id="desc1" class="smallarea" data-save placeholder="Briefly explain the topic and goal of the assignment."></textarea></div>
+   <div class="field"><label for="writing1">Paste your writing here (optional)</label><textarea id="writing1" data-save placeholder="Paste your writing here..."></textarea></div>
+   <div class="field"><label for="link1">Link to the original work (optional)</label><input id="link1" data-save type="url" placeholder="https://docs.google.com/..."></div>
+  </article>
+  <article class="work-card">
+   <h3>Writing piece 2</h3>
+   <div class="grid">
+    <div class="field"><label for="title2">Title / assignment name</label><input id="title2" data-save placeholder="Name of your second assignment"></div>
+    <div class="field"><label for="type2">Type of writing</label><input id="type2" data-save placeholder="Essay, reflection, research, etc."></div>
+   </div>
+   <div class="field"><label for="desc2">What was this assignment about?</label><textarea id="desc2" class="smallarea" data-save placeholder="Briefly explain the topic and goal of the assignment."></textarea></div>
+   <div class="field"><label for="writing2">Paste your writing here (optional)</label><textarea id="writing2" data-save placeholder="Paste your writing here..."></textarea></div>
+   <div class="field"><label for="link2">Link to the original work (optional)</label><input id="link2" data-save type="url" placeholder="https://docs.google.com/..."></div>
+  </article>
+  <article class="work-card">
+   <h3>Writing piece 3</h3>
+   <div class="grid">
+    <div class="field"><label for="title3">Title / assignment name</label><input id="title3" data-save placeholder="Name of your third assignment"></div>
+    <div class="field"><label for="type3">Type of writing</label><input id="type3" data-save placeholder="Essay, reflection, research, etc."></div>
+   </div>
+   <div class="field"><label for="desc3">What was this assignment about?</label><textarea id="desc3" class="smallarea" data-save placeholder="Briefly explain the topic and goal of the assignment."></textarea></div>
+   <div class="field"><label for="writing3">Paste your writing here (optional)</label><textarea id="writing3" data-save placeholder="Paste your writing here..."></textarea></div>
+   <div class="field"><label for="link3">Link to the original work (optional)</label><input id="link3" data-save type="url" placeholder="https://docs.google.com/..."></div>
+  </article>
+ </section>
+
+ <section class="growth">
+  <h2>My growth as a writer</h2>
+  <p class="muted">The assignment asks you to reflect on your process and explain how feedback or revision changed your writing.</p>
+  <div class="field"><label for="growth">What changed in your writing this semester?</label><textarea id="growth" data-save placeholder="Think about feedback you received, a first draft that changed, a skill you improved, or something you would do differently next time."></textarea></div>
+  <div class="field"><label for="project">My major project / showstopper (optional)</label><textarea id="project" class="smallarea" data-save placeholder="Briefly describe your final major project and why it matters."></textarea></div>
+ </section>
+
+ <section class="intro">
+  <h2>Save and share</h2>
+  <p class="muted">Your edits save automatically in this browser on this device. Export a backup before moving to another computer. Use Print / Save as PDF to make a PDF copy.</p>
+  <div class="actions">
+   <button class="primary" id="editText">Edit website text</button>
+   <button class="secondary" id="export">Download backup</button>
+   <button class="secondary" id="print">Print / Save as PDF</button>
+   <button class="danger" id="clear">Clear all entries</button>
+  </div>
+  <div class="status" id="status" aria-live="polite">Ready. Your changes save as you type.</div>
+ </section>
+</main>
+<footer>My English Writing Portfolio · Made to be simple to update</footer>
+<script>
+const fields=[...document.querySelectorAll('[data-save]')];
+const textItems=[...document.querySelectorAll('h1,h2,h3,p,label,.eyebrow,.pill,footer')];
+const key='englishWritingPortfolioV1';
+const textKey='englishWritingPortfolioTextV1';
+let textEditMode=false;
+function setStatus(message){document.getElementById('status').textContent=message;}
+function saveFields(){
+ const data={};fields.forEach(el=>data[el.id]=el.value);
+ try{localStorage.setItem(key,JSON.stringify(data));setStatus('Your writing and form entries are saved in this browser.');}
+ catch(e){setStatus('Autosave is unavailable here. Download a backup to keep your work.');}
+}
+function savePageText(){
+ const data={};textItems.forEach((el,i)=>data[i]=el.textContent);
+ try{localStorage.setItem(textKey,JSON.stringify(data));setStatus('Your website wording has been saved in this browser.');}
+ catch(e){setStatus('Could not autosave the website wording. Download a backup.');}
+}
+function load(){
+ try{const data=JSON.parse(localStorage.getItem(key)||'{}');fields.forEach(el=>{if(data[el.id]!==undefined)el.value=data[el.id];});}catch(e){}
+ try{const copy=JSON.parse(localStorage.getItem(textKey)||'{}');textItems.forEach((el,i)=>{if(copy[i]!==undefined)el.textContent=copy[i];});}catch(e){}
+}
+function setTextEditMode(enabled){
+ textEditMode=enabled;document.body.classList.toggle('edit-mode',enabled);
+ textItems.forEach(el=>{el.dataset.textEditable='true';el.contentEditable=enabled?'true':'false';el.spellcheck=enabled;});
+ document.getElementById('editText').textContent=enabled?'Finish editing text':'Edit website text';
+ setStatus(enabled?'Editing is on. Click any heading, paragraph, label, or section title and type your changes.':'Editing is off. Your website wording is saved.');
+}
+fields.forEach(el=>el.addEventListener('input',saveFields));
+textItems.forEach(el=>el.addEventListener('input',savePageText));
+document.getElementById('editText').addEventListener('click',()=>setTextEditMode(!textEditMode));
+document.getElementById('export').addEventListener('click',()=>{
+ const data={fields:{},pageText:{}};fields.forEach(el=>data.fields[el.id]=el.value);textItems.forEach((el,i)=>data.pageText[i]=el.textContent);
+ const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='my-english-writing-portfolio-backup.json';a.click();URL.revokeObjectURL(a.href);
+ setStatus('Backup downloaded, including your writing and customized website text.');
+});
+document.getElementById('print').addEventListener('click',()=>window.print());
+document.getElementById('clear').addEventListener('click',()=>{
+ if(confirm('Clear all portfolio entries and customized wording saved in this browser? This cannot be undone unless you have a backup.')){
+  fields.forEach(el=>el.value='');localStorage.removeItem(key);localStorage.removeItem(textKey);location.reload();
+ }
+});
+load();
+</script>
+</body>
+</html>
